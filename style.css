@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    background: white;
+    padding: 45px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Form */
+
+#profileForm {
+    display: none;
+    background: white;
+    margin-top: 25px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+#profileForm h2 {
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+}
+
+#continueBtn {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* Other Interest */
+
+#otherInterestBox {
+    display: none;
+}
+
+#suggestion {
+    font-size: 14px;
+    color: #6b7280;
+    margin-top: 7px;
+}
+
+/* Google-style suggestions */
+
+.suggestion-item {
+    padding: 11px 13px;
+    margin-top: 6px;
+    border-radius: 8px;
+    background: #f3f4f6;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.suggestion-item:hover {
+    background: #e5e7eb;
+}
+
+/* Roadmap */
+
+#roadmap {
+    display: none;
+    margin-top: 25px;
+}
+
+.roadmap-header {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-bottom: 18px;
+}
+
+.small-title,
+.career-card span,
+.skills-card span,
+.tip-card span {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #2563eb;
+}
+
+.roadmap-header h2 {
+    margin: 8px 0;
+}
+
+#welcome {
+    color: #6b7280;
+}
+
+/* Career Card */
+
+.career-card,
+.skills-card,
+.tip-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.career-card h3 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+/* Skills */
+
+#skillsList {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+#skillsList li {
+    margin: 10px 0;
+    color: #4b5563;
+}
+
+/* Helpful Tip */
+
+.tip-card p {
+    margin-top: 10px;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* Use Suggestion */
+
+#useSuggestion {
+    display: none;
+    margin-top: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+/* Restart */
+
+#restartBtn {
+    width: 100%;
+    background: #374151;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    #profileForm,
+    .roadmap-header,
+    .career-card,
+    .skills-card,
+    .tip-card {
+        padding: 22px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

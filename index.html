@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Career Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./icon.png">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Home -->
+        <div class="hero">
+
+            <div class="logo">🎯</div>
+
+            <h1>AI Career Planner</h1>
+
+            <p>
+                Discover the right career path based on your
+                branch and interests.
+            </p>
+
+            <button id="startBtn">Get Started →</button>
+
+        </div>
+
+
+        <!-- Student Profile -->
+        <div id="profileForm">
+
+            <h2>Tell us about yourself</h2>
+
+            <p class="form-subtitle">
+                Fill in your details to explore your career path.
+            </p>
+
+
+            <label for="name">Your Name</label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+            >
+
+
+            <label for="branch">Your Branch</label>
+
+            <select id="branch">
+
+                <option value="">Select your branch</option>
+
+                <option value="CSE">
+                    Computer Science (CSE)
+                </option>
+
+                <option value="Mechanical">
+                    Mechanical Engineering
+                </option>
+
+                <option value="Aerospace">
+                    Aerospace Engineering
+                </option>
+
+                <option value="Civil">
+                    Civil Engineering
+                </option>
+
+                <option value="Electrical">
+                    Electrical Engineering
+                </option>
+
+                <option value="ECE">
+                    Electronics & Communication (ECE)
+                </option>
+
+            </select>
+
+
+            <label for="interest">Your Interest</label>
+
+            <select id="interest">
+
+                <option value="">
+                    Select your interest
+                </option>
+
+            </select>
+
+
+            <!-- Other Interest -->
+            <div id="otherInterestBox">
+
+                <label for="otherInterest">
+                    Enter your interest
+                </label>
+
+                <input
+                    type="text"
+                    id="otherInterest"
+                    placeholder="Type your interest"
+                    autocomplete="off"
+                >
+
+                <p id="suggestion"></p>
+
+                <button
+                    type="button"
+                    id="useSuggestion"
+                >
+                    Use suggestion
+                </button>
+
+            </div>
+
+
+            <label for="goal">Your Career Goal</label>
+
+            <input
+                type="text"
+                id="goal"
+                placeholder="Example: Get a good job"
+            >
+
+
+            <button id="continueBtn">
+                Create My Career Plan →
+            </button>
+
+        </div>
+
+
+        <!-- Career Roadmap -->
+        <div id="roadmap">
+
+            <div class="roadmap-header">
+
+                <span class="small-title">
+                    YOUR PERSONALIZED PLAN
+                </span>
+
+                <h2>🎯 Your Career Roadmap</h2>
+
+                <p id="welcome"></p>
+
+            </div>
+
+
+            <!-- Recommended Career -->
+            <div class="career-card">
+
+                <span>RECOMMENDED CAREER</span>
+
+                <h3 id="career"></h3>
+
+            </div>
+
+
+            <!-- Skills -->
+            <div class="skills-card">
+
+                <span>SKILLS TO LEARN</span>
+
+                <ul id="skillsList"></ul>
+
+            </div>
+
+
+            <!-- Helpful Tip -->
+            <div class="tip-card">
+
+                <span>💡 HELPFUL TIP</span>
+
+                <p id="helpfulTip"></p>
+
+            </div>
+
+
+            <button id="restartBtn">
+                ← Start Again
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        AI Career Planner • Built for students
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
